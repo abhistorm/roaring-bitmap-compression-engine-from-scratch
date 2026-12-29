@@ -1,0 +1,1 @@
+matplotlib>=3.5  # only for plots in run_experiment.py; core is stdlib-only

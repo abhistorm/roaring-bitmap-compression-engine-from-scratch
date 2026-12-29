@@ -1,0 +1,353 @@
+{
+  "synthetic_workloads": true,
+  "note": "All workloads are seeded synthetic data; sizes/latencies are real measurements from this run.",
+  "environment": {
+    "python": "3.12.3",
+    "platform": "Linux-7.0.0-58-generic-x86_64-with-glibc2.39"
+  },
+  "oracle": {
+    "seed": 424242,
+    "trials": 400,
+    "operations_checked": 2272493,
+    "mismatches": 0
+  },
+  "benchmarks": [
+    {
+      "name": "random 0.01%",
+      "kind": "random",
+      "density": 0.0001,
+      "universe": 4194304,
+      "cardinality_a": 419,
+      "cardinality_b": 419,
+      "intersection_cardinality": 0,
+      "sizes_bytes": {
+        "roaring": 1300,
+        "naive_bitset": 524288,
+        "python_set_approx": 44716
+      },
+      "bits_per_element_roaring": 24.821,
+      "container_stats_a": {
+        "array": 64,
+        "bitset": 0,
+        "run": 0,
+        "containers": 64,
+        "cardinality": 419,
+        "payload_bytes": 838
+      },
+      "latency_ms_median": {
+        "build_roaring": 0.3730300004463061,
+        "build_set": 0.011276999430265278,
+        "and_roaring": 0.1246880001417594,
+        "and_set": 0.005498000064108055,
+        "and_naive_int": 0.11619399992923718,
+        "or_roaring": 0.4645970002457034,
+        "or_set": 0.01408099979016697,
+        "or_naive_int": 0.04120199992030393,
+        "xor_roaring": 0.3752129996428266,
+        "andnot_roaring": 0.2953930006697192,
+        "contains_4000_roaring": 1.806091000617016,
+        "contains_4000_set": 0.11120699946332024,
+        "contains_4000_naive": 0.6318480000118143,
+        "iterate_roaring": 0.05305899958329974,
+        "iterate_set": 0.023334999241342302,
+        "serialize_roaring": 0.056674999541428406,
+        "deserialize_roaring": 0.309052999909909
+      }
+    },
+    {
+      "name": "random 0.1%",
+      "kind": "random",
+      "density": 0.001,
+      "universe": 4194304,
+      "cardinality_a": 4194,
+      "cardinality_b": 4194,
+      "intersection_cardinality": 2,
+      "sizes_bytes": {
+        "roaring": 8850,
+        "naive_bitset": 524288,
+        "python_set_approx": 248720
+      },
+      "bits_per_element_roaring": 16.881,
+      "container_stats_a": {
+        "array": 64,
+        "bitset": 0,
+        "run": 0,
+        "containers": 64,
+        "cardinality": 4194,
+        "payload_bytes": 8388
+      },
+      "latency_ms_median": {
+        "build_roaring": 2.5308080003014766,
+        "build_set": 0.16522799978702096,
+        "and_roaring": 0.9268200001315563,
+        "and_set": 0.10062100045615807,
+        "and_naive_int": 0.04710099983640248,
+        "or_roaring": 2.3056800000631483,
+        "or_set": 0.2594500001578126,
+        "or_naive_int": 0.05021499964641407,
+        "xor_roaring": 2.2476229996755137,
+        "andnot_roaring": 1.4518389998556813,
+        "contains_4000_roaring": 2.1341219999158056,
+        "contains_4000_set": 0.15250900014507351,
+        "contains_4000_naive": 0.6412019993149443,
+        "iterate_roaring": 0.3139509999527945,
+        "iterate_set": 0.1879519995782175,
+        "serialize_roaring": 0.15066599917190615,
+        "deserialize_roaring": 0.9097550000660704
+      }
+    },
+    {
+      "name": "random 1%",
+      "kind": "random",
+      "density": 0.01,
+      "universe": 4194304,
+      "cardinality_a": 41943,
+      "cardinality_b": 41943,
+      "intersection_cardinality": 408,
+      "sizes_bytes": {
+        "roaring": 84348,
+        "naive_bitset": 524288,
+        "python_set_approx": 3271772
+      },
+      "bits_per_element_roaring": 16.088,
+      "container_stats_a": {
+        "array": 64,
+        "bitset": 0,
+        "run": 0,
+        "containers": 64,
+        "cardinality": 41943,
+        "payload_bytes": 83886
+      },
+      "latency_ms_median": {
+        "build_roaring": 26.193908999630366,
+        "build_set": 2.407924000181083,
+        "and_roaring": 6.7828600003849715,
+        "and_set": 1.3772769998467993,
+        "and_naive_int": 0.04454700047062943,
+        "or_roaring": 28.032207999785896,
+        "or_set": 5.238581000412523,
+        "or_naive_int": 0.041092000174103305,
+        "xor_roaring": 31.196466999972472,
+        "andnot_roaring": 17.022936000103073,
+        "contains_4000_roaring": 3.094693999628362,
+        "contains_4000_set": 0.16342499930033227,
+        "contains_4000_naive": 0.644766999357671,
+        "iterate_roaring": 3.223386999707145,
+        "iterate_set": 2.504078000129084,
+        "serialize_roaring": 0.8905959994081059,
+        "deserialize_roaring": 5.633535000015399
+      }
+    },
+    {
+      "name": "random 10%",
+      "kind": "random",
+      "density": 0.1,
+      "universe": 4194304,
+      "cardinality_a": 419430,
+      "cardinality_b": 419430,
+      "intersection_cardinality": 41912,
+      "sizes_bytes": {
+        "roaring": 524750,
+        "naive_bitset": 524288,
+        "python_set_approx": 28521472
+      },
+      "bits_per_element_roaring": 10.009,
+      "container_stats_a": {
+        "array": 0,
+        "bitset": 64,
+        "run": 0,
+        "containers": 64,
+        "cardinality": 419430,
+        "payload_bytes": 524288
+      },
+      "latency_ms_median": {
+        "build_roaring": 417.7963490001275,
+        "build_set": 68.80135000028531,
+        "and_roaring": 20.556970000143338,
+        "and_set": 20.422958999915863,
+        "and_naive_int": 0.0433450004493352,
+        "or_roaring": 1.730808000502293,
+        "or_set": 78.23602900043625,
+        "or_naive_int": 0.042564000068523455,
+        "xor_roaring": 1.6795299998193514,
+        "andnot_roaring": 1.986921000025177,
+        "contains_4000_roaring": 1.8704570002228138,
+        "contains_4000_set": 0.20160300027782796,
+        "contains_4000_naive": 0.7000599998718826,
+        "iterate_roaring": 123.0120549998901,
+        "iterate_set": 44.79758799971023,
+        "serialize_roaring": 0.24386599943682086,
+        "deserialize_roaring": 1.4188989998729085
+      }
+    },
+    {
+      "name": "random 50%",
+      "kind": "random",
+      "density": 0.5,
+      "universe": 4194304,
+      "cardinality_a": 2097152,
+      "cardinality_b": 2097152,
+      "intersection_cardinality": 1049476,
+      "sizes_bytes": {
+        "roaring": 524750,
+        "naive_bitset": 524288,
+        "python_set_approx": 125829336
+      },
+      "bits_per_element_roaring": 2.002,
+      "container_stats_a": {
+        "array": 0,
+        "bitset": 64,
+        "run": 0,
+        "containers": 64,
+        "cardinality": 2097152,
+        "payload_bytes": 524288
+      },
+      "latency_ms_median": {
+        "build_roaring": 1289.5894840003166,
+        "build_set": 388.29839099980745,
+        "and_roaring": 2.4265820002256078,
+        "and_set": 174.7250909993454,
+        "and_naive_int": 0.041181999222317245,
+        "or_roaring": 1.6720000003260793,
+        "or_set": 270.55736700003763,
+        "or_naive_int": 0.043235000703134574,
+        "xor_roaring": 1.73942099991109,
+        "andnot_roaring": 1.9682940001075622,
+        "contains_4000_roaring": 1.9551040004444076,
+        "contains_4000_set": 0.5917979997320799,
+        "contains_4000_naive": 0.7811519999449956,
+        "iterate_roaring": 581.8729399998119,
+        "iterate_set": 119.59401499916567,
+        "serialize_roaring": 0.24695100000826642,
+        "deserialize_roaring": 1.40170400027273
+      }
+    },
+    {
+      "name": "clustered 0.1%",
+      "kind": "clustered",
+      "density": 0.001,
+      "universe": 4194304,
+      "cardinality_a": 4608,
+      "cardinality_b": 4608,
+      "intersection_cardinality": 0,
+      "sizes_bytes": {
+        "roaring": 131,
+        "naive_bitset": 524288,
+        "python_set_approx": 260312
+      },
+      "bits_per_element_roaring": 0.227,
+      "container_stats_a": {
+        "array": 0,
+        "bitset": 0,
+        "run": 9,
+        "containers": 9,
+        "cardinality": 4608,
+        "payload_bytes": 54
+      },
+      "latency_ms_median": {
+        "build_roaring": 2.045448999524524,
+        "build_set": 0.14523800018650945,
+        "and_roaring": 0.00536800052941544,
+        "and_set": 0.09547299941914389,
+        "and_naive_int": 0.08200299998861738,
+        "or_roaring": 0.12014000003546244,
+        "or_set": 0.1721279995763325,
+        "or_naive_int": 0.03149699932691874,
+        "xor_roaring": 0.10823199954757001,
+        "andnot_roaring": 0.051697999879252166,
+        "contains_4000_roaring": 1.2254089997441042,
+        "contains_4000_set": 0.22299400006886572,
+        "contains_4000_naive": 0.7209519999378244,
+        "iterate_roaring": 0.4597000006469898,
+        "iterate_set": 0.16872299966053106,
+        "serialize_roaring": 0.01181799962068908,
+        "deserialize_roaring": 0.03926899989892263
+      }
+    },
+    {
+      "name": "clustered 1%",
+      "kind": "clustered",
+      "density": 0.01,
+      "universe": 4194304,
+      "cardinality_a": 41984,
+      "cardinality_b": 42429,
+      "intersection_cardinality": 334,
+      "sizes_bytes": {
+        "roaring": 756,
+        "naive_bitset": 524288,
+        "python_set_approx": 3272920
+      },
+      "bits_per_element_roaring": 0.144,
+      "container_stats_a": {
+        "array": 0,
+        "bitset": 0,
+        "run": 46,
+        "containers": 46,
+        "cardinality": 41984,
+        "payload_bytes": 420
+      },
+      "latency_ms_median": {
+        "build_roaring": 17.96142500006681,
+        "build_set": 1.4987289996497566,
+        "and_roaring": 0.08118200003082165,
+        "and_set": 0.684126000123797,
+        "and_naive_int": 0.04088100013177609,
+        "or_roaring": 0.4287230003683362,
+        "or_set": 2.003206000154023,
+        "or_naive_int": 0.042112999835808296,
+        "xor_roaring": 0.4948329997205292,
+        "andnot_roaring": 0.27973000032943673,
+        "contains_4000_roaring": 2.1999919999871054,
+        "contains_4000_set": 0.20422599936864572,
+        "contains_4000_naive": 0.6712969998261542,
+        "iterate_roaring": 4.112652000003436,
+        "iterate_set": 1.6140219995577354,
+        "serialize_roaring": 0.04364500000519911,
+        "deserialize_roaring": 0.19019499995920341
+      }
+    },
+    {
+      "name": "clustered 10%",
+      "kind": "clustered",
+      "density": 0.1,
+      "universe": 4194304,
+      "cardinality_a": 419842,
+      "cardinality_b": 419550,
+      "intersection_cardinality": 36518,
+      "sizes_bytes": {
+        "roaring": 3718,
+        "naive_bitset": 524288,
+        "python_set_approx": 28533008
+      },
+      "bits_per_element_roaring": 0.071,
+      "container_stats_a": {
+        "array": 0,
+        "bitset": 0,
+        "run": 64,
+        "containers": 64,
+        "cardinality": 419842,
+        "payload_bytes": 3256
+      },
+      "latency_ms_median": {
+        "build_roaring": 243.69552499956626,
+        "build_set": 34.895908999715175,
+        "and_roaring": 1.086860999748751,
+        "and_set": 20.576659000653308,
+        "and_naive_int": 0.043215000005147886,
+        "or_roaring": 1.559870999699342,
+        "or_set": 63.18102600016573,
+        "or_naive_int": 0.044897000407218,
+        "xor_roaring": 2.740322000136075,
+        "andnot_roaring": 1.005768999675638,
+        "contains_4000_roaring": 3.4334729998590774,
+        "contains_4000_set": 0.40152299970941385,
+        "contains_4000_naive": 0.6547520006279228,
+        "iterate_roaring": 39.56328299955203,
+        "iterate_set": 26.018104999820935,
+        "serialize_roaring": 0.17029499940690584,
+        "deserialize_roaring": 0.770745999943756
+      }
+    }
+  ],
+  "runtime_seconds": 47.22
+}
